@@ -1,6 +1,6 @@
-# p3dm
+# CHNB
 
-Benchmark data for multimodal narrative understanding.
+The Classical Hollywood Narrative Benchmark
 
 ## Summary
 
@@ -8,6 +8,7 @@ This repository contains benchmark questions/answers for multimodal narrative un
 
 David Bamman, Kent Chang, Allison Cooper, Juishan Hsu, Reina Kushihashi, Madison Mar, Arnav Podichetty, Rachael Samberg, Ipek Nil Sancak and Yuhan Shao (2026), "Evaluating Multimodal Narrative Understanding of Popular Hollywood Films", ArXiV (forthcoming).
 
+Information on identifying popular Hollywood movies (that forms the basis of this collection) can be found on a companion repository: [https://github.com/bamman-group/variety-boxoffice/](https://github.com/bamman-group/variety-boxoffice/).
 
 
 ## Data
