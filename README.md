@@ -50,6 +50,7 @@ chmod 755 download_movies.sh
 ./download_movies.sh
 ```
 
+## Notes
 
-
+The films that comprise this benchmark were selected based on publication years prior to 1931 or to lack of evidence of required registration renewal; while we exclude several categories of protected films (e.g., adaptations of copyrighted works), inclusion does not constitute a legal warranty of public domain status. 
 
