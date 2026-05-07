@@ -6,7 +6,7 @@ The Classical Hollywood Narrative Benchmark
 
 This repository contains benchmark questions/answers for multimodal narrative understanding of 61 popular Hollywood movies, with questions pertaining to temporality, plot, character, setting, perspective, representation, symbolism and object identification. This research is described in the following article:
 
-David Bamman, Kent K. Chang, Allison Cooper, Juishan Hsu, Reina Kushihashi, Madison Mar, Arnav Podichetty, Rachael Samberg, Ipek Nil Sancak and Yuhan Shao (2026), "Evaluating Multimodal Narrative Understanding of Popular Hollywood Films", arXiv (forthcoming).
+David Bamman, Kent K. Chang, Allison Cooper, Juishan Hsu, Reina Kushihashi, Madison Mar, Arnav Podichetty, Rachael Samberg, Ipek Nil Sancak and Yuhan Shao (2026), "Evaluating Multimodal Narrative Understanding of Popular Hollywood Films", [preprint](https://people.ischool.berkeley.edu/~dbamman/pubs/pdf/chnb.pdf).
 
 Information on identifying popular Hollywood movies (that forms the basis of this collection) can be found on a companion repository: [https://github.com/bamman-group/variety-boxoffice/](https://github.com/bamman-group/variety-boxoffice/).
 
