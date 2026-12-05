@@ -72,8 +72,11 @@ the repository layout:
     ├── output/
     │   ├── results/                <- one CSV per (experiment, model, config)
     │   └── world_state_histories/  <- cached chronological caption assemblies (Socratic)
+    ├── predictions/            <- reference model predictions (see below)
     └── ...
 ```
+
+The experimental results reported in Table 1 can be found in `predictions/`: one folder per table subgroup, one `.csv` file per model, where each row is `qid` (same as in `data/benchmark.jsonl`), `pred` (model prediction among A, B, C, D; X indicates model responses from which no valid option letter could be parsed, including refusals and empty responses), and `correct` (1 if `pred` is same as the benchmark `answer`, else 0). 
 
 Common path overrides:
 
